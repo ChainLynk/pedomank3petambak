@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#123f35">
+<title>PETAMBAK SIAGA | Panduan K3 Tambak Air Tawar</title>
+<style>
+:root{--forest:#123f35;--green:#1e6654;--amber:#c27a3a;--cream:#fff8ef;--paper:#fff;--ink:#24332e;--muted:#61716a;--line:#e7e1d7;--red:#a83232;--pale:#edf4ef}
+*{box-sizing:border-box}body{margin:0;background:#f4f1e9;color:var(--ink);font:18px/1.58 Arial,Helvetica,sans-serif}
+header{background:var(--forest);color:#fff;padding:24px 16px 30px;border-bottom:7px solid var(--amber)}
+.wrap{max-width:980px;margin:auto;padding:0 16px}.topline{font-size:13px;letter-spacing:2px;font-weight:bold;color:#f1c99f}
+h1{font-size:clamp(31px,7vw,48px);line-height:1.08;margin:8px 0}header p{max-width:700px;margin:8px 0;color:#f1eee7;font-size:19px}
+nav{background:#fff;position:sticky;top:0;z-index:5;border-bottom:1px solid var(--line);overflow-x:auto;white-space:nowrap}
+nav .wrap{display:flex;gap:7px;padding-top:9px;padding-bottom:9px}
+nav button{background:#edf1ed;color:var(--forest);border:0;border-radius:30px;padding:10px 14px;font-weight:bold;font-size:15px;cursor:pointer}
+nav button.active{background:var(--forest);color:#fff}
+main{padding:18px 0 55px}section{scroll-margin-top:70px;margin:22px 0}
+h2{color:var(--forest);font-size:28px;line-height:1.2;margin:0 0 12px}h3{color:var(--forest);font-size:21px;margin:7px 0}
+p{margin:7px 0 12px}button{font:inherit;cursor:pointer}
+.hero-note,.notice{background:#fff0d9;border-left:6px solid var(--amber);padding:15px 17px;border-radius:10px;margin:14px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:17px;box-shadow:0 2px 8px #173e300b}
+.card p{color:var(--muted)}.icon{font-size:30px}.tag{display:inline-block;background:#f3dfc9;color:#59371f;border-radius:25px;padding:3px 10px;font-size:13px;font-weight:bold}
+.action{background:var(--forest);color:#fff;border:0;border-radius:11px;padding:12px 16px;font-weight:bold;margin:5px 5px 5px 0}
+.alt{background:#f2e1d2;color:#4b3020}.soft{background:#eaf1ec;color:var(--forest)}
+.panel{background:#fff;border:1px solid var(--line);border-radius:16px;padding:19px;margin:13px 0}
+.step{display:flex;gap:12px;align-items:flex-start;padding:13px 0;border-bottom:1px solid var(--line)}.step:last-child{border:0}
+.num{flex:0 0 34px;height:34px;border-radius:50%;background:var(--forest);color:white;display:grid;place-items:center;font-weight:bold}
+ul,ol{padding-left:25px}li{margin:8px 0}
+.callout{background:var(--pale);padding:13px 15px;border-radius:10px;margin:12px 0}
+.danger{background:#fff0ed;border-left:5px solid var(--red);padding:13px 15px;border-radius:9px;margin:12px 0}
+.small{font-size:14px;color:var(--muted)}.hidden{display:none!important}
+select,input[type=text]{width:100%;padding:13px;border:2px solid #d8ded8;border-radius:10px;font:inherit;background:white;margin:5px 0 12px}
+label{font-weight:bold;display:block;margin-top:8px}
+.checkrow{display:flex;gap:11px;align-items:flex-start;padding:11px 0;border-bottom:1px solid var(--line)}
+.checkrow input{width:22px;height:22px;flex-shrink:0;margin-top:3px;accent-color:var(--green)}
+.progress{height:11px;background:#e8e5dd;border-radius:20px;overflow:hidden;margin:10px 0}.bar{height:100%;background:var(--amber);width:0}
+.result{padding:14px;background:#eaf3ed;border-radius:10px;margin-top:12px}
+.video-list a{display:block;padding:13px;background:#f5f1e9;border-radius:10px;color:var(--forest);font-weight:bold;text-decoration:none;margin:9px 0}
+footer{background:var(--forest);color:#f5eee6;padding:25px 16px;font-size:14px}
+@media(max-width:540px){body{font-size:17px}.panel,.card{padding:15px}nav button{font-size:14px}}
+@media print{nav,.action,header .topline{display:none!important}body{background:white;font-size:12pt}.card,.panel{break-inside:avoid;box-shadow:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<div class="topline">PANDUAN KESELAMATAN KERJA PETAMBAK</div>
+<h1>PETAMBAK<br>SIAGA</h1>
+<p>Panduan praktis agar bekerja di tambak air tawar lebih aman dan sehat. Kenali bahaya, ikuti langkah pengamanan, dan lindungi diri setiap hari.</p>
+</div></header>
+<nav><div class="wrap">
+<button class="active" onclick="go('beranda',this)">Beranda</button>
+<button onclick="go('alur',this)">Alur K3</button>
+<button onclick="go('pengendalian',this)">Pengendalian</button>
+<button onclick="go('alatbantu',this)">Checklist</button>
+<button onclick="go('darurat',this)">P3K Darurat</button>
+<button onclick="go('video',this)">Video</button>
+</div></nav>
+<main class="wrap">
+<section id="beranda">
+<div class="hero-note"><strong>Ingat 4 langkah utama:</strong> Kenali bahaya → Nilai risikonya → Kendalikan → Biasakan kerja aman.</div>
+<h2>Mulai dari kondisi tambak sendiri</h2>
+<p>Gunakan panduan ini sebelum dan selama bekerja. Pilih bagian yang ingin Anda pelajari.</p>
+<div class="grid">
+<div class="card"><div class="icon">👀</div><h3>Kenali bahaya</h3><p>Periksa tepi kolam, listrik, bahan kimia, air, lumpur, beban dan cuaca.</p><button class="action" onclick="go('alur')">Pelajari</button></div>
+<div class="card"><div class="icon">🛠️</div><h3>Kendalikan risiko</h3><p>Ikuti langkah pengendalian sebelum mulai bekerja.</p><button class="action" onclick="go('pengendalian')">Pelajari</button></div>
+<div class="card"><div class="icon">☑️</div><h3>Periksa kesiapan</h3><p>Gunakan checklist yang bisa dicentang langsung di HP.</p><button class="action" onclick="go('alatbantu')">Mulai checklist</button></div>
+<div class="card"><div class="icon">🩹</div><h3>Hadapi keadaan darurat</h3><p>Pelajari langkah awal saat tersengat listrik, terkena bahan kimia atau terluka.</p><button class="action" onclick="go('darurat')">Pelajari P3K</button></div>
+</div>
+<div class="panel"><h3>Kenapa K3 penting bagi petambak?</h3><p>Kecelakaan dapat menyebabkan biaya berobat, kehilangan hari kerja, ikan tidak terurus, dan keluarga ikut terdampak. K3 bertujuan agar petambak bekerja aman, sehat, dan produktif.</p><p><strong>Ingat:</strong> K3 penting bagi setiap petambak, termasuk yang bekerja sendiri.</p></div>
+</section>
+
+<section id="alur" class="hidden">
+<h2>Alur penerapan K3 di tambak</h2>
+<p>Lakukan urutan berikut setiap kali akan bekerja. Jangan menunggu sampai terjadi kecelakaan.</p>
+<div class="panel">
+<div class="step"><div class="num">1</div><div><h3>Amati area kerja</h3><p>Berjalanlah melihat kondisi sekitar. Periksa tepi kolam dan pipa, permukaan licin atau berlumut, kabel, pompa, aerator, bahan kimia, lumpur, hewan pengganggu dan kondisi cuaca.</p></div></div>
+<div class="step"><div class="num">2</div><div><h3>Tentukan bahayanya</h3><p>Tanyakan: apa yang dapat mencederai atau membuat sakit? Contohnya kabel terkelupas, lantai licin, kaporit, luka terbuka, beban berat, panas matahari, ular atau patil ikan.</p></div></div>
+<div class="step"><div class="num">3</div><div><h3>Nilai tingkat risikonya</h3><p>Tanyakan dua hal: seberapa sering bahaya bisa terjadi (jarang, kadang, sering) dan seberapa parah akibatnya (ringan, sedang, berat).</p><p>Bahaya yang sering terjadi dan dapat menimbulkan akibat berat—seperti sengatan listrik atau tenggelam—harus ditangani lebih dahulu.</p></div></div>
+<div class="step"><div class="num">4</div><div><h3>Pilih pengendalian</h3><p>Utamakan menghilangkan bahaya. Jika belum bisa, gunakan penggantian, rekayasa, aturan kerja, dan APD sebagai lapisan perlindungan.</p></div></div>
+<div class="step"><div class="num">5</div><div><h3>Periksa ulang</h3><p>Pastikan tindakan pengendalian sudah dilakukan. Jika masih ada bahaya yang belum aman, jangan memaksakan pekerjaan pada area tersebut.</p></div></div>
+</div>
+<h3>Contoh bahaya yang sering dijumpai</h3>
+<div class="grid">
+<div class="card"><strong>Kolam dan pipa</strong><p>Licin atau berlumut → terpeleset, tercebur, tenggelam.</p></div>
+<div class="card"><strong>Listrik</strong><p>Kabel rusak atau sambungan basah → tersengat atau kebakaran.</p></div>
+<div class="card"><strong>Bahan kimia</strong><p>Debu, uap atau percikan → iritasi mata, kulit dan napas.</p></div>
+<div class="card"><strong>Air dan lumpur</strong><p>Kuman masuk melalui luka → infeksi kulit atau penyakit dari air.</p></div>
+<div class="card"><strong>Angkat beban</strong><p>Karung pakan atau jaring berat → nyeri punggung dan cedera otot.</p></div>
+<div class="card"><strong>Panas dan hewan</strong><p>Terik matahari, ular dan patil ikan → kelelahan panas, gigitan atau luka.</p></div>
+</div>
+</section>
+
+<section id="pengendalian" class="hidden">
+<h2>Prosedur pengendalian K3</h2>
+<p>Pilih bahaya yang Anda temui di tambak untuk melihat cara mengendalikannya.</p>
+<label for="hazard">Pilih bahaya di tambak</label>
+<select id="hazard" onchange="showControl()">
+<option value="licin">Tepi kolam licin / risiko tercebur</option><option value="listrik">Kabel, pompa dan aerator</option><option value="kimia">Kaporit / disinfektan / obat</option><option value="biologi">Air kolam, lumpur dan luka</option><option value="angkat">Mengangkat pakan, jaring atau ikan</option><option value="panas">Bekerja saat cuaca panas</option><option value="hewan">Ular, tikus dan patil ikan</option>
+</select>
+<div class="panel" id="controlResult" aria-live="polite"></div>
+<h3>Urutan pengendalian yang perlu diingat</h3>
+<div class="panel">
+<div class="step"><div class="num">1</div><div><h3>Eliminasi — hilangkan</h3><p>Hilangkan sumber bahaya. Contoh: jangan biarkan kabel melintas di tepi kolam.</p></div></div>
+<div class="step"><div class="num">2</div><div><h3>Substitusi — ganti</h3><p>Ganti bahan atau cara kerja dengan pilihan yang lebih aman jika tersedia.</p></div></div>
+<div class="step"><div class="num">3</div><div><h3>Rekayasa — buat pengaman</h3><p>Buat jalur antiselip, pagar atau tali pengaman, serta penutup dan pelindung kabel.</p></div></div>
+<div class="step"><div class="num">4</div><div><h3>Administratif — atur cara kerja</h3><p>Buat aturan kerja, rambu, jadwal, pemeriksaan rutin dan hindari bekerja sendirian.</p></div></div>
+<div class="step"><div class="num">5</div><div><h3>APD — lindungi tubuh</h3><p>Gunakan sepatu boot antiselip, sarung tangan, masker, topi atau pelampung sesuai bahaya.</p><p><strong>APD adalah lapisan terakhir, bukan satu-satunya pengaman.</strong></p></div></div>
+</div>
+</section>
+
+<section id="alatbantu" class="hidden">
+<h2>Checklist sebelum dan selama bekerja</h2>
+<p>Centang hal yang sudah dilakukan. Checklist ini dapat digunakan saat belajar maupun pemeriksaan rutin di tambak.</p>
+<div class="panel">
+<h3>1. Area dan jalur kerja</h3><div id="checks1"></div>
+<h3>2. Listrik dan peralatan</h3><div id="checks2"></div>
+<h3>3. Bahan kimia dan kebersihan</h3><div id="checks3"></div>
+<h3>4. Kesiapan diri dan keadaan darurat</h3><div id="checks4"></div>
+<div class="progress"><div class="bar" id="checkBar"></div></div><p id="checkCount" class="small">0 pemeriksaan selesai</p>
+<button class="action" onclick="resetChecks()">Ulangi checklist</button>
+<button class="action alt" onclick="window.print()">Cetak checklist</button>
+<div id="checkSummary" class="result hidden"></div>
+</div>
+<div class="panel"><h3>Catatan temuan di tambak</h3><label for="finding">Bahaya apa yang ditemukan dan di mana lokasinya?</label><input id="finding" type="text" placeholder="Contoh: kabel pompa terkelupas dekat kolam 2"><label for="actionNote">Apa tindakan yang akan dilakukan?</label><input id="actionNote" type="text" placeholder="Contoh: matikan listrik dan minta bantuan teknisi"><button class="action" onclick="saveNote()">Simpan catatan di halaman ini</button><div id="noteResult" class="small"></div><p class="small">Catatan ini tidak tersimpan setelah halaman ditutup. Tuliskan kembali jika ingin menyimpannya.</p></div>
+</section>
+
+<section id="darurat" class="hidden">
+<h2>P3K dan tanggap darurat</h2>
+<div class="danger"><strong>Utamakan keselamatan penolong.</strong> Jangan masuk ke area berbahaya atau menyentuh korban sebelum sumber bahaya diamankan.</div>
+<div class="panel"><h3>Langkah umum saat terjadi kecelakaan</h3>
+<div class="step"><div class="num">1</div><div><strong>Pastikan lokasi aman</strong><p>Periksa apakah masih ada listrik, bahan kimia, risiko tenggelam atau bahaya lain.</p></div></div>
+<div class="step"><div class="num">2</div><div><strong>Panggil bantuan</strong><p>Hubungi 112 jika tersedia, ambulans atau Puskesmas terdekat.</p></div></div>
+<div class="step"><div class="num">3</div><div><strong>Periksa kondisi korban</strong><p>Periksa kesadaran dan napas. Berikan pertolongan sesuai kemampuan dan pelatihan.</p></div></div>
+<div class="step"><div class="num">4</div><div><strong>Bawa ke fasilitas kesehatan</strong><p>Jangan menunda pemeriksaan jika ada kondisi yang berbahaya.</p></div></div></div>
+<label for="emergency">Pilih kejadian</label>
+<select id="emergency" onchange="showEmergency()"><option value="electric">Tersengat listrik</option><option value="chemical">Terpapar bahan kimia</option><option value="wound">Luka berdarah</option><option value="fracture">Patah atau terkilir</option><option value="snake">Gigitan ular</option><option value="heat">Kelelahan panas</option></select>
+<div class="panel" id="emergencyResult"></div>
+<div class="notice"><strong>Isi minimal kotak P3K tambak:</strong> kasa steril, plester, perban, antiseptik, sarung tangan sekali pakai, gunting, kain segitiga, senter dan daftar nomor darurat. Tentukan penanggung jawab P3K dan pasang nomor darurat di area tambak.</div>
+</section>
+
+<section id="video" class="hidden">
+<h2>Video dan bahan belajar tambahan</h2>
+<p>Pilih topik video yang ingin Anda pelajari. Video akan terbuka di YouTube.</p>
+<div class="video-list">
+<a target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query=K3+keselamatan+kerja+di+area+tambak+ikan">▶ Video: Keselamatan kerja di area tambak</a>
+<a target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query=cara+mengangkat+beban+yang+benar+ergonomi">▶ Video: Cara mengangkat beban dengan benar</a>
+<a target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query=keselamatan+listrik+di+lingkungan+basah">▶ Video: Bahaya listrik di lingkungan basah</a>
+<a target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query=pertolongan+pertama+paparan+bahan+kimia+mata+kulit">▶ Video: Pertolongan pertama paparan bahan kimia</a>
+<a target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query=pertolongan+pertama+gigitan+ular+Kemenkes">▶ Video: Pertolongan pertama gigitan ular</a>
+</div>
+
+</section>
+</main>
+<footer><div class="wrap"><strong>PETAMBAK SIAGA</strong><br>Kenali bahaya. Kendalikan risiko. Bekerja aman dan sehat.</div></footer>
+<script>
+const pages=['beranda','alur','pengendalian','alatbantu','darurat','video'];
+function go(id,btn){pages.forEach(p=>document.getElementById(p).classList.toggle('hidden',p!==id));document.querySelectorAll('nav button').forEach(b=>b.classList.remove('active'));if(btn)btn.classList.add('active');else{let i=pages.indexOf(id);document.querySelectorAll('nav button')[i].classList.add('active')}window.scrollTo({top:0,behavior:'smooth'});}
+const controls={
+licin:{title:'Tepi kolam licin atau berisiko tercebur',danger:'Terpeleset, tercebur atau tenggelam.',steps:['Periksa tepi kolam dan pipa sebelum mulai bekerja.','Jangan berjalan di atas pipa bingkai kolam.','Bersihkan atau tangani bagian yang licin dan berlumut.','Buat jalur kerja antiselip dan pasang pagar atau tali pengaman bila diperlukan.','Buat aturan agar tidak bekerja sendirian, terutama saat lelah atau sakit.','Gunakan sepatu boot antiselip; gunakan pelampung bila pekerjaan memerlukannya.']},
+listrik:{title:'Kabel, pompa dan aerator',danger:'Sengatan listrik atau kebakaran akibat korsleting.',steps:['Periksa kabel, steker dan sambungan sebelum alat digunakan.','Jangan gunakan kabel yang terkelupas atau sambungan yang rusak.','Gunakan kabel khusus luar ruang; tinggikan dan lindungi sambungan dari air.','Jangan biarkan kabel terendam atau melintang di jalan kerja.','Pastikan tersedia pengaman arus bocor (GPAS/RCD), grounding dan peralatan berlabel SNI.','Keringkan tangan dan matikan listrik sebelum menyentuh atau memperbaiki alat.','Jangan pegang pompa atau aerator yang menyala dengan tangan basah. Jika tidak terampil, minta bantuan orang kompeten.']},
+kimia:{title:'Kaporit, disinfektan, obat atau pakan berdebu',danger:'Iritasi mata, kulit dan saluran pernapasan atau paparan bahan berbahaya.',steps:['Baca label dan petunjuk keselamatan produk sebelum digunakan.','Simpan di wadah asli yang tertutup, tempat kering dan teduh, jauh dari anak-anak serta makanan.','Jangan mencampur kaporit dengan bahan lain atau mencampur bahan kimia sendiri.','Gunakan sarung tangan, masker dan kacamata saat menakar atau menebar.','Bekerja searah angin dan di tempat berventilasi.','Jangan makan, minum atau merokok saat menangani bahan kimia.','Cuci tangan dan badan setelah selesai bekerja.']},
+biologi:{title:'Air kolam, lumpur dan luka terbuka',danger:'Kuman dapat masuk melalui luka dan menyebabkan infeksi atau penyakit dari air.',steps:['Periksa apakah ada luka terbuka sebelum bekerja.','Tutup luka dengan plester kedap air.','Gunakan sarung tangan atau sepatu boot saat kontak dengan air dan lumpur.','Cuci tangan memakai sabun setelah kontak dengan air, lumpur atau ikan.','Segera bersihkan luka. Periksakan ke fasilitas kesehatan jika luka bengkak, nyeri atau disertai demam.','Jaga area kolam tetap bersih dan tidak semak.']},
+angkat:{title:'Mengangkat pakan, jaring atau ikan',danger:'Nyeri punggung dan cedera otot.',steps:['Dekati beban sebelum mengangkat.','Tekuk lutut, bukan membungkukkan punggung.','Jaga punggung tetap tegak dan beban dekat dengan badan.','Jangan memutar badan saat mengangkat.','Bagi beban menjadi lebih kecil atau gunakan ember kecil/troli.','Minta bantuan orang lain jika beban terlalu berat.','Atur peralatan dekat jangkauan dan hindari membungkuk terlalu lama.']},
+panas:{title:'Bekerja di bawah terik matahari',danger:'Dehidrasi dan kelelahan akibat panas.',steps:['Jika memungkinkan, jadwalkan pekerjaan pada pagi atau sore hari.','Gunakan topi lebar dan pakaian yang menutup tubuh.','Sediakan air minum dan minum dengan cukup.','Beristirahat secara teratur di tempat teduh.','Waspadai pusing, lemas, mual, serta kulit panas dan kering.','Jika muncul tanda bahaya, pindah ke tempat teduh, longgarkan pakaian dan beri minum bila masih sadar.']},
+hewan:{title:'Ular, tikus, duri atau patil ikan',danger:'Gigitan, sengatan atau luka yang dapat terinfeksi.',steps:['Jaga area sekitar kolam bersih dan tidak semak.','Perhatikan sekitar sebelum memindahkan barang atau bekerja di tepi kolam.','Gunakan alas kaki dan sarung tangan sesuai pekerjaan.','Jika tergigit ular, tenangkan korban dan batasi gerak anggota tubuh yang tergigit.','Jangan menyayat atau menghisap luka gigitan ular. Segera bawa ke fasilitas kesehatan.']}
+};
+function showControl(){let x=controls[document.getElementById('hazard').value];document.getElementById('controlResult').innerHTML=`<span class="tag">PROSEDUR PENGENDALIAN</span><h3>${x.title}</h3><div class="danger"><strong>Risiko:</strong> ${x.danger}</div><ol>${x.steps.map(s=>`<li>${s}</li>`).join('')}</ol>`}
+const emergency={
+electric:['Matikan sumber listrik melalui saklar/MCB sebelum menyentuh korban.','Jika tidak dapat dimatikan, jauhkan sumber listrik menggunakan benda kering yang tidak menghantarkan listrik, seperti kayu kering. Jangan menyentuh korban langsung.','Periksa napas dan kesadaran. Bila tidak bernapas normal, minta bantuan darurat dan lakukan RJP hanya jika terlatih.','Jika ada luka bakar, dinginkan dengan air mengalir sekitar 10–20 menit dan tutup kain bersih.','Semua korban sengatan listrik perlu diperiksa di fasilitas kesehatan karena gangguan jantung atau jaringan dalam dapat muncul belakangan.'],
+chemical:['Mata: bilas dengan air bersih mengalir sekitar 15 menit. Jangan digosok.','Kulit: lepaskan pakaian yang terkena bahan kimia, lalu bilas dengan banyak air mengalir.','Terhirup: pindahkan korban ke udara segar. Pastikan penolong tidak ikut terpapar.','Tertelan: jangan paksa korban muntah. Segera ke fasilitas kesehatan dan bawa label produk.'],
+wound:['Tekan bagian yang berdarah menggunakan kain bersih.','Setelah perdarahan berhenti, bersihkan luka dan tutup dengan kasa atau penutup luka bersih.','Cari bantuan medis jika luka berat, perdarahan tidak berhenti atau terdapat tanda infeksi.'],
+fracture:['Jangan memaksa bagian yang cedera untuk digerakkan atau diluruskan.','Batasi gerakan bagian yang cedera (imobilisasi) sesuai kemampuan.','Bawa korban ke fasilitas kesehatan.'],
+snake:['Tenangkan korban dan batasi gerak anggota tubuh yang tergigit.','Jangan menyayat, menghisap, memijat atau mengikat luka gigitan.','Segera bawa korban ke fasilitas kesehatan.'],
+heat:['Pindahkan korban ke tempat teduh.','Longgarkan pakaian dan bantu korban beristirahat.','Beri minum bila korban sadar dan mampu menelan.','Jika kesadaran terganggu, kondisi memburuk atau tidak membaik, segera cari bantuan medis.']
+};
+const emergencyTitles={electric:'Tersengat listrik',chemical:'Terpapar bahan kimia',wound:'Luka berdarah',fracture:'Patah atau terkilir',snake:'Gigitan ular',heat:'Kelelahan panas'};
+function showEmergency(){let k=document.getElementById('emergency').value;document.getElementById('emergencyResult').innerHTML=`<h3>${emergencyTitles[k]}</h3><ol>${emergency[k].map(s=>`<li>${s}</li>`).join('')}</ol>`}
+const checklist={
+checks1:['Jalur berjalan tidak licin dan tidak terhalang.','Tidak berjalan di atas pipa bingkai kolam.','Area sekitar kolam bersih dan tidak semak.'],
+checks2:['Kabel dan sambungan tidak terkelupas atau rusak.','Kabel tidak terendam dan tidak melintang di jalur kerja.','Sambungan listrik terlindung dari air.','Listrik dimatikan sebelum perbaikan atau pemeriksaan yang menyentuh peralatan.'],
+checks3:['Bahan kimia disimpan dalam wadah asli, tertutup dan jauh dari makanan/anak-anak.','Label produk dibaca sebelum digunakan.','Tidak mencampur bahan kimia sendiri.','Sarung tangan, masker dan kacamata tersedia sesuai kebutuhan.','Luka terbuka ditutup dengan plester kedap air.'],
+checks4:['Sepatu boot atau APD sesuai pekerjaan tersedia.','Air minum dan tempat istirahat teduh tersedia.','Tidak bekerja sendirian saat lelah atau sakit.','Kotak P3K dan daftar nomor darurat tersedia.','Ada orang yang mengetahui cara meminta bantuan.']
+};
+function renderChecks(){Object.entries(checklist).forEach(([id,items])=>{document.getElementById(id).innerHTML=items.map((s,i)=>`<label class="checkrow"><input type="checkbox" onchange="updateProgress()"><span>${s}</span></label>`).join('')})}
+function updateProgress(){let all=[...document.querySelectorAll('#alatbantu input[type=checkbox]')],n=all.filter(x=>x.checked).length;document.getElementById('checkBar').style.width=(n/all.length*100)+'%';document.getElementById('checkCount').textContent=`${n} dari ${all.length} pemeriksaan sudah dicentang.`;let box=document.getElementById('checkSummary');box.classList.remove('hidden');box.textContent=n===all.length?'Semua pemeriksaan sudah dicentang. Tetap periksa kondisi tambak selama bekerja.':`Masih ada ${all.length-n} pemeriksaan yang belum dicentang. Periksa kembali sebelum mulai bekerja.`}
+function resetChecks(){document.querySelectorAll('#alatbantu input[type=checkbox]').forEach(x=>x.checked=false);document.getElementById('checkBar').style.width='0';document.getElementById('checkCount').textContent='0 pemeriksaan selesai';document.getElementById('checkSummary').classList.add('hidden')}
+function saveNote(){let a=document.getElementById('finding').value.trim(),b=document.getElementById('actionNote').value.trim();if(!a||!b){document.getElementById('noteResult').textContent='Isi bahaya yang ditemukan dan tindakan yang akan dilakukan.';return}document.getElementById('noteResult').textContent='Catatan: '+a+' | Tindakan: '+b}
+renderChecks();showControl();showEmergency();
+</script>
+</body></html>
